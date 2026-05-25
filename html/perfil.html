@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAIZEN - Perfil</title>
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <div class="logo-container">
+            <div class="logo-teresias">
+                <img src="img/TERESIAS.gif" alt="Logo KAIZEN">
+            </div>
+            <h1 class="logo-title">Kaizen</h1>
+        </div>
+        <nav>
+            <ul class="nav-container">
+                <li><a href="index.html" class="nav-button">Inicio</a></li>
+                <li><a href="quienes.html" class="nav-button">Quiénes Somos</a></li>
+                <li><a href="contacto.html" class="nav-button">Contacto</a></li>
+                <li><a href="niveles.html" class="nav-button">Niveles</a></li>
+                <li><a href="perfil.html" class="nav-button">Perfil</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="profile-layout">
+
+    <!-- PANEL IZQUIERDO: USUARIO -->
+    <section class="profile-card">
+        <div class="profile-avatar-wrapper">
+
+            <div class="profile-avatar" id="profile-avatar"></div>
+
+            <label class="avatar-upload">
+                Cambiar foto
+                <input type="file" id="avatar-input" accept="image/*">
+            </label>
+
+            <!-- 🔥 CARRUSEL DE AVATARES -->
+            <div class="avatar-carousel-title">Escoge tu avatar</div>
+
+            <div class="avatar-carousel-wrapper">
+                <button class="avatar-arrow left" id="avatar-left">‹</button>
+
+                <div class="avatar-carousel" id="avatar-carousel"></div>
+
+                <button class="avatar-arrow right" id="avatar-right">›</button>
+            </div>
+
+        </div>
+
+        <div class="profile-info">
+            <span class="profile-tag">Usuario KAIZEN</span>
+
+            <div class="profile-name-row">
+                <input type="text" id="profile-name" class="profile-name-input" value="Aprendiz KAIZEN">
+                <button id="profile-name-save" class="name-save-btn">Guardar</button>
+            </div>
+
+            <div class="profile-meta">
+                <span id="profile-level-badge" class="level-badge">Nivel 1</span>
+                <span class="member-since" id="member-since">Miembro desde 19 de mayo de 2024</span>
+            </div>
+
+            <p class="profile-subtitle">¡Aprendiendo a comunicar de manera efectiva!</p>
+        </div>
+
+        <div class="profile-stats">
+            <div class="profile-stat">
+                <span class="profile-stat-label">XP</span>
+                <span class="profile-stat-value" id="p-xp">0</span>
+            </div>
+            <div class="profile-stat">
+                <span class="profile-stat-label">Gemas</span>
+                <span class="profile-stat-value" id="p-gems">0</span>
+            </div>
+            <div class="profile-stat">
+                <span class="profile-stat-label">Racha</span>
+                <span class="profile-stat-value" id="p-streak">0</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PANEL CENTRAL: PROGRESO -->
+    <section class="progress-card">
+        <h2 class="section-title">Progreso</h2>
+        <div class="unit-progress-list" id="unit-progress-list"></div>
+    </section>
+
+    <!-- PANEL DERECHO: LOGROS + HISTORIAL -->
+    <section class="side-panel">
+        <div class="achievements-card">
+            <h2 class="section-title">Logros</h2>
+            <div class="achievements-list" id="achievements-list"></div>
+        </div>
+
+        <div class="history-card">
+            <h2 class="section-title">Historial de actividad</h2>
+            <div class="history-list" id="history-list"></div>
+            <button class="history-cta" onclick="goToLevels()">Empieza a aprender</button>
+        </div>
+    </section>
+
+</div>
+
+<script src="js/perfil.js"></script>
+</body>
+</html>
